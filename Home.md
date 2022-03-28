@@ -5,3 +5,4 @@ Welcome to the shopbasket wiki!
 - [ ] Learn ArgoCD. Another repository required.
 - [ ] Create a repository form helm chart
 - [ ] Database Migration
+
