@@ -1,9 +1,19 @@
 Welcome to the shopbasket wiki!
 
-- [ ] Publish Docker image
-- [ ] Frontend Development
-- [ ] How to embed that static content into go binary .. In order to create a single docker file.
-- [ ] Learn ArgoCD. Another repository required.
+Essential:
+
+- [ ] (baiju) How to embed that static content into go binary .. In order to create a single docker file.
+- [ ] Try with ArgoCD new repo
+- [ ] (kartik, feny) Automated tests
+- [ ] SBO CR creation as part of helm chart
+
+
+Manual:
+
+- [ ] Create a namespace
 - [ ] Database Migration
-- [ ] Learn how to publish packages into the github registry.
+- [ ] Make SBO operator installation
+- [ ] Make Crunchy operator installation
+
+Future Ideas:
 
