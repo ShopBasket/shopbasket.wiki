@@ -16,7 +16,7 @@ echo $CR_PAT | docker login ghcr.io -u USERNAME --password-stdin
 ```
 Build an image
 ```
-docker build -t ghcr.io/shopbasket/shopbasket:latest
+docker build -t ghcr.io/shopbasket/shopbasket:latest .
 ```
 Push and image 
 ```
