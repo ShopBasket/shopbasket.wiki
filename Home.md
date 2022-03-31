@@ -8,7 +8,8 @@ Essential:
 - [ ] SBO CR creation as part of helm chart
 - [ ] UI polishing
 - [ ] Dedicated cluster for staging and production environment
-- [ ] CI automations
+- [ ] CI automation
+- [ ] Add go:generate to do the `ng build`
 
 
 Manual:
