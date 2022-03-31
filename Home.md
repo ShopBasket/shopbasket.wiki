@@ -6,6 +6,7 @@ Essential:
 - [ ] Try with ArgoCD new repo
 - [ ] (kartik, feny) Automated tests
 - [ ] SBO CR creation as part of helm chart
+- [ ] UI polishing
 
 
 Manual:
