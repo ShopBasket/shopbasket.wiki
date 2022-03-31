@@ -16,3 +16,7 @@ Future Ideas:
 
 - [ ] SBO CR creation as part of helm chart
 - [ ] Add go:generate to do the `ng build`
+
+# Demo Plan
+
+TODO: Discuss
