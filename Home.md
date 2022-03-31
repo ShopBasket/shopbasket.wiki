@@ -7,6 +7,8 @@ Essential:
 - [ ] (kartik, feny) Automated tests
 - [ ] SBO CR creation as part of helm chart
 - [ ] UI polishing
+- [ ] Dedicated cluster for staging and production environment
+- [ ] CI automations
 
 
 Manual:
