@@ -26,7 +26,8 @@ Future Ideas:
 3. Make a change in code and push
 4. Quick walk through of the code
 
+```
 Orange  Fruit 50
 Apple Fruit 90
 5Star Chocolate 25
-
+```
