@@ -2,6 +2,7 @@ Welcome to the shopbasket wiki!
 
 Essential:
 
+- [ ] Automate Docker Image publishing through GitHub Actions
 - [ ] Try with ArgoCD new repo
 - [ ] Dedicated cluster for staging and production environment
 
