@@ -4,6 +4,7 @@ Essential:
 
 - [ ] Automate Docker Image publishing through GitHub Actions
 - [ ] Try with ArgoCD new repo
+- [ ] Create Route for the application (make it part of the Helm Chart)
 - [ ] Dedicated cluster for staging and production environment
 
 Manual:
