@@ -23,3 +23,6 @@ Future Ideas:
 
 1. Start with an overview of the project
 2. Explain the technologies
+3. Make a change in code and push
+4. Quick walk through of the code
+
