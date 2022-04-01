@@ -21,4 +21,5 @@ Future Ideas:
 
 # Demo Plan
 
-TODO: Discuss
+1. Start with an overview of the project
+2. Explain the technologies
